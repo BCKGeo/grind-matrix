@@ -1,0 +1,3 @@
+.release/
+.env
+__pycache__/

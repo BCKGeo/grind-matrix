@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Grind Matrix
+## Notes: Tracks your play session: XP per hour, time to level, kills to level, quests, kills, ammo, money, loot value, materials, crafting, skill ups in every profession and weapon skill, class quirks, strangers you helped, and personal records. Matrix themed window. /grind opens it.
+## Version: @project-version@
+## Author: BCKGeo
+## SavedVariablesPerCharacter: GrindMatrixDB
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+## Category-enUS: Miscellaneous
+## X-License: MIT
+## X-Website: https://github.com/BCKGeo/grind-matrix
+
+Core.lua
