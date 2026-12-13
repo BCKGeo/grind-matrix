@@ -1,8 +1,8 @@
 name: Test and release
 
-# Tests run on every push and pull request. A pushed tag (for example 1.4.0)
+# Tests run on every push and pull request. A pushed tag (for example 1.0.0)
 # also builds the zip and uploads it to CurseForge, Wago, WoWInterface and a
-# GitHub release. Tags must be annotated: git tag -a 1.4.0 -m "1.4.0"
+# GitHub release. Tags must be annotated: git tag -a 1.0.0 -m "1.0.0"
 on:
   push:
     branches: [main]
