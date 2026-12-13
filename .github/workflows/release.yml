@@ -28,7 +28,7 @@ jobs:
       contents: write
     env:
       CF_API_TOKEN: ${{ secrets.CURSEFORGE }}
-      WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN }}
+      WAGO_API_TOKEN: ${{ secrets.WAGOIO }}
       WOWI_API_TOKEN: ${{ secrets.WOWI_API_TOKEN }}
       GH_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
